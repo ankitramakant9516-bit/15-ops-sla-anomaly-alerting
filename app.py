@@ -63,7 +63,7 @@ with tab_feed:
                 "p95_ratio_vs_14d", "avg_backlog_age_hrs", "composite_z", "iso_score",
             ]
         ],
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )
 
@@ -89,7 +89,7 @@ with tab_drill:
             )
         )
     fig.update_layout(title=f"{city} — {queue}: SLA Breach % vs 14-Day Trailing Baseline", yaxis_title="Breach %", height=400)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     fig_p95 = px.line(
         sub,
@@ -98,7 +98,7 @@ with tab_drill:
         title=f"{city} — {queue}: P50 / P90 / P95 Resolution Time (SLA Target: {sub['sla_target_mins'].iloc[0]:.0f} mins)",
     )
     fig_p95.add_hline(y=float(sub["sla_target_mins"].iloc[0]), line_dash="dot", line_color="red")
-    st.plotly_chart(fig_p95, use_container_width=True)
+    st.plotly_chart(fig_p95, width="stretch")
 
 with tab_heat:
     util = scored_df.copy()
@@ -111,7 +111,7 @@ with tab_heat:
         labels=dict(x="Ops Queue", y="City", color="P95 / SLA (%)"),
         aspect="auto",
     )
-    st.plotly_chart(fig_hm, use_container_width=True)
+    st.plotly_chart(fig_hm, width="stretch")
 
 with tab_webhook:
     st.subheader(f"Structured Webhook Alert Payloads ({len(alerts)} alerts)")

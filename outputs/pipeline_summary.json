@@ -1,0 +1,28 @@
+{
+  "total_city_queue_days": 4320,
+  "total_tickets_evaluated": 88531,
+  "overall_sla_breach_pct": 4.15,
+  "alerts_generated": 8,
+  "severity_breakdown": {
+    "P1": 6,
+    "P2": 2
+  },
+  "detection_evaluation": {
+    "planted_incidents": 5,
+    "incidents_detected": 5,
+    "incident_recall_pct": 100.0,
+    "planted_incident_days": 8,
+    "flagged_days_total": 8,
+    "true_positive_days": 8,
+    "false_positive_days": 0,
+    "day_precision_pct": 100.0,
+    "day_recall_pct": 100.0
+  },
+  "dispatch": {
+    "mode": "dry_run",
+    "alerts_written": 8,
+    "delivered": 0,
+    "failed": 0,
+    "payload_path": "C:\\Users\\ankit\\OneDrive\\Documents\\github-portfolio\\15-ops-sla-anomaly-alerting\\outputs\\alerts.json"
+  }
+}

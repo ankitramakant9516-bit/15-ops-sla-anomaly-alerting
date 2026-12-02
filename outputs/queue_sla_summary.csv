@@ -1,0 +1,5 @@
+queue,total_tickets,avg_breach_pct,avg_p50_mins,avg_p95_mins,sla_target_mins
+billing,19896,2.93,120.33,190.1,240.0
+delivery_escalation,24199,5.1,48.32,79.95,90.0
+dispatch,28792,4.26,63.53,104.19,120.0
+vendor_onboarding,15644,4.29,244.93,389.32,480.0

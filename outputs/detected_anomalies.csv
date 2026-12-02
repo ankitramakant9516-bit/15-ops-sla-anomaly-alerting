@@ -1,0 +1,9 @@
+metric_date,city,queue,sla_target_mins,ticket_count,sla_breach_pct,avg_resolution_mins,p50_resolution_mins,p90_resolution_mins,p95_resolution_mins,avg_backlog_age_hrs,aged_backlog_tickets,rolling_14d_p95_mins,rolling_14d_breach_pct,rolling_14d_ticket_count,rolling_14d_backlog_hrs,p95_ratio_vs_14d,breach_delta_pp,is_weekend,breached_tickets,backlog_ratio_vs_14d,z_p95,z_breach,z_backlog,z_volume,composite_z,iso_score,iso_flag,severity,is_anomaly
+2025-07-18,Bengaluru,dispatch,120.0,48,87.5,172.5,161.2,228.7,240.5,23.25,48,110.7,5.98,32.6,1.89,2.17,81.52,0,42,12.3,7.88,35.34,131.34,2.92,49.73,0.1419,True,P1,True
+2025-07-19,Bengaluru,dispatch,120.0,35,85.71,185.1,185.0,276.2,297.5,22.96,35,119.2,11.46,33.4,3.43,2.5,74.25,1,30,6.69,10.23,8.99,9.28,-0.22,9.5,0.1149,True,P1,True
+2025-08-11,Mumbai,delivery_escalation,90.0,55,90.91,162.0,146.8,227.3,258.5,20.33,55,81.8,4.12,26.4,1.47,3.16,86.79,0,50,13.83,19.47,13.42,141.49,4.72,47.56,0.1488,True,P1,True
+2025-08-12,Mumbai,delivery_escalation,90.0,67,80.6,139.0,130.3,204.8,218.9,20.04,67,94.2,10.12,28.2,2.81,2.32,70.48,0,54,7.13,6.97,8.12,9.25,5.4,8.0,0.1256,True,P1,True
+2025-09-04,Delhi NCR,billing,240.0,30,50.0,263.2,239.8,337.0,367.4,22.41,30,187.8,1.75,20.0,3.48,1.96,48.25,0,15,6.44,6.42,30.35,67.06,3.71,31.15,0.1334,True,P1,True
+2025-11-22,Pune,dispatch,120.0,29,62.07,137.9,126.6,189.7,198.1,14.66,26,99.8,3.26,21.6,1.87,1.98,58.81,1,18,7.84,8.24,8.95,61.57,1.69,21.86,0.1248,True,P1,True
+2025-10-15,Hyderabad,vendor_onboarding,480.0,18,44.44,502.8,466.5,764.1,820.9,35.33,18,403.7,4.75,14.4,7.29,2.03,39.69,0,8,4.85,4.97,13.58,34.57,1.35,15.82,0.1086,True,P2,True
+2025-10-16,Hyderabad,vendor_onboarding,480.0,21,42.86,470.9,440.6,598.6,705.0,35.62,21,436.6,7.92,14.6,9.39,1.61,34.94,0,9,3.79,3.07,8.06,9.42,1.18,6.65,0.0628,True,P2,True

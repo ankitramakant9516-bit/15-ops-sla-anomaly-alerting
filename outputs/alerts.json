@@ -1,0 +1,250 @@
+[
+  {
+    "alert_id": "SLA-078E79C7",
+    "event_type": "ops.sla.anomaly",
+    "severity": "P1",
+    "metric_date": "2025-07-18",
+    "city": "Bengaluru",
+    "queue": "dispatch",
+    "summary": "[P1] Bengaluru dispatch SLA breach hit 87.5% (+81.5 pp vs 14d baseline), P95=240m (2.17x baseline)",
+    "observed": {
+      "ticket_count": 48,
+      "sla_breach_pct": 87.5,
+      "p50_resolution_mins": 161.2,
+      "p90_resolution_mins": 228.7,
+      "p95_resolution_mins": 240.5,
+      "avg_backlog_age_hrs": 23.25
+    },
+    "baseline_14d": {
+      "sla_breach_pct": 5.98,
+      "p95_resolution_mins": 110.7,
+      "ticket_count": 32.6,
+      "avg_backlog_age_hrs": 1.89
+    },
+    "detector_scores": {
+      "composite_robust_z": 49.73,
+      "z_breach": 35.34,
+      "z_p95": 7.88,
+      "z_backlog": 131.34,
+      "isolation_forest_score": 0.1419
+    },
+    "recommended_runbook": "Inspect WMS sorter/manifest sync logs, pause auto-batching if delayed >15m, and re-route overflow to backup hub."
+  },
+  {
+    "alert_id": "SLA-001C527F",
+    "event_type": "ops.sla.anomaly",
+    "severity": "P1",
+    "metric_date": "2025-07-19",
+    "city": "Bengaluru",
+    "queue": "dispatch",
+    "summary": "[P1] Bengaluru dispatch SLA breach hit 85.7% (+74.2 pp vs 14d baseline), P95=298m (2.50x baseline)",
+    "observed": {
+      "ticket_count": 35,
+      "sla_breach_pct": 85.71,
+      "p50_resolution_mins": 185.0,
+      "p90_resolution_mins": 276.2,
+      "p95_resolution_mins": 297.5,
+      "avg_backlog_age_hrs": 22.96
+    },
+    "baseline_14d": {
+      "sla_breach_pct": 11.46,
+      "p95_resolution_mins": 119.2,
+      "ticket_count": 33.4,
+      "avg_backlog_age_hrs": 3.43
+    },
+    "detector_scores": {
+      "composite_robust_z": 9.5,
+      "z_breach": 8.99,
+      "z_p95": 10.23,
+      "z_backlog": 9.28,
+      "isolation_forest_score": 0.1149
+    },
+    "recommended_runbook": "Inspect WMS sorter/manifest sync logs, pause auto-batching if delayed >15m, and re-route overflow to backup hub."
+  },
+  {
+    "alert_id": "SLA-576BB844",
+    "event_type": "ops.sla.anomaly",
+    "severity": "P1",
+    "metric_date": "2025-08-11",
+    "city": "Mumbai",
+    "queue": "delivery_escalation",
+    "summary": "[P1] Mumbai delivery_escalation SLA breach hit 90.9% (+86.8 pp vs 14d baseline), P95=258m (3.16x baseline)",
+    "observed": {
+      "ticket_count": 55,
+      "sla_breach_pct": 90.91,
+      "p50_resolution_mins": 146.8,
+      "p90_resolution_mins": 227.3,
+      "p95_resolution_mins": 258.5,
+      "avg_backlog_age_hrs": 20.33
+    },
+    "baseline_14d": {
+      "sla_breach_pct": 4.12,
+      "p95_resolution_mins": 81.8,
+      "ticket_count": 26.4,
+      "avg_backlog_age_hrs": 1.47
+    },
+    "detector_scores": {
+      "composite_robust_z": 47.56,
+      "z_breach": 13.42,
+      "z_p95": 19.47,
+      "z_backlog": 141.49,
+      "isolation_forest_score": 0.1488
+    },
+    "recommended_runbook": "Trigger last-mile fleet surge routing, check weather/hub congestion advisories, and auto-notify impacted customers."
+  },
+  {
+    "alert_id": "SLA-DBC476A2",
+    "event_type": "ops.sla.anomaly",
+    "severity": "P1",
+    "metric_date": "2025-08-12",
+    "city": "Mumbai",
+    "queue": "delivery_escalation",
+    "summary": "[P1] Mumbai delivery_escalation SLA breach hit 80.6% (+70.5 pp vs 14d baseline), P95=219m (2.32x baseline)",
+    "observed": {
+      "ticket_count": 67,
+      "sla_breach_pct": 80.6,
+      "p50_resolution_mins": 130.3,
+      "p90_resolution_mins": 204.8,
+      "p95_resolution_mins": 218.9,
+      "avg_backlog_age_hrs": 20.04
+    },
+    "baseline_14d": {
+      "sla_breach_pct": 10.12,
+      "p95_resolution_mins": 94.2,
+      "ticket_count": 28.2,
+      "avg_backlog_age_hrs": 2.81
+    },
+    "detector_scores": {
+      "composite_robust_z": 8.0,
+      "z_breach": 8.12,
+      "z_p95": 6.97,
+      "z_backlog": 9.25,
+      "isolation_forest_score": 0.1256
+    },
+    "recommended_runbook": "Trigger last-mile fleet surge routing, check weather/hub congestion advisories, and auto-notify impacted customers."
+  },
+  {
+    "alert_id": "SLA-950755EC",
+    "event_type": "ops.sla.anomaly",
+    "severity": "P1",
+    "metric_date": "2025-09-04",
+    "city": "Delhi NCR",
+    "queue": "billing",
+    "summary": "[P1] Delhi NCR billing SLA breach hit 50.0% (+48.2 pp vs 14d baseline), P95=367m (1.96x baseline)",
+    "observed": {
+      "ticket_count": 30,
+      "sla_breach_pct": 50.0,
+      "p50_resolution_mins": 239.8,
+      "p90_resolution_mins": 337.0,
+      "p95_resolution_mins": 367.4,
+      "avg_backlog_age_hrs": 22.41
+    },
+    "baseline_14d": {
+      "sla_breach_pct": 1.75,
+      "p95_resolution_mins": 187.8,
+      "ticket_count": 20.0,
+      "avg_backlog_age_hrs": 3.48
+    },
+    "detector_scores": {
+      "composite_robust_z": 31.15,
+      "z_breach": 30.35,
+      "z_p95": 6.42,
+      "z_backlog": 67.06,
+      "isolation_forest_score": 0.1334
+    },
+    "recommended_runbook": "Check GST/ERP settlement API error codes, trigger dead-letter queue replay, and notify Finance Ops on-call."
+  },
+  {
+    "alert_id": "SLA-E3107D37",
+    "event_type": "ops.sla.anomaly",
+    "severity": "P1",
+    "metric_date": "2025-11-22",
+    "city": "Pune",
+    "queue": "dispatch",
+    "summary": "[P1] Pune dispatch SLA breach hit 62.1% (+58.8 pp vs 14d baseline), P95=198m (1.98x baseline)",
+    "observed": {
+      "ticket_count": 29,
+      "sla_breach_pct": 62.07,
+      "p50_resolution_mins": 126.6,
+      "p90_resolution_mins": 189.7,
+      "p95_resolution_mins": 198.1,
+      "avg_backlog_age_hrs": 14.66
+    },
+    "baseline_14d": {
+      "sla_breach_pct": 3.26,
+      "p95_resolution_mins": 99.8,
+      "ticket_count": 21.6,
+      "avg_backlog_age_hrs": 1.87
+    },
+    "detector_scores": {
+      "composite_robust_z": 21.86,
+      "z_breach": 8.95,
+      "z_p95": 8.24,
+      "z_backlog": 61.57,
+      "isolation_forest_score": 0.1248
+    },
+    "recommended_runbook": "Inspect WMS sorter/manifest sync logs, pause auto-batching if delayed >15m, and re-route overflow to backup hub."
+  },
+  {
+    "alert_id": "SLA-E6E56805",
+    "event_type": "ops.sla.anomaly",
+    "severity": "P2",
+    "metric_date": "2025-10-15",
+    "city": "Hyderabad",
+    "queue": "vendor_onboarding",
+    "summary": "[P2] Hyderabad vendor_onboarding SLA breach hit 44.4% (+39.7 pp vs 14d baseline), P95=821m (2.03x baseline)",
+    "observed": {
+      "ticket_count": 18,
+      "sla_breach_pct": 44.44,
+      "p50_resolution_mins": 466.5,
+      "p90_resolution_mins": 764.1,
+      "p95_resolution_mins": 820.9,
+      "avg_backlog_age_hrs": 35.33
+    },
+    "baseline_14d": {
+      "sla_breach_pct": 4.75,
+      "p95_resolution_mins": 403.7,
+      "ticket_count": 14.4,
+      "avg_backlog_age_hrs": 7.29
+    },
+    "detector_scores": {
+      "composite_robust_z": 15.82,
+      "z_breach": 13.58,
+      "z_p95": 4.97,
+      "z_backlog": 34.57,
+      "isolation_forest_score": 0.1086
+    },
+    "recommended_runbook": "Activate temporary KYC verification pool and enable automated GSTIN pre-check queue prioritization."
+  },
+  {
+    "alert_id": "SLA-A06CCD37",
+    "event_type": "ops.sla.anomaly",
+    "severity": "P2",
+    "metric_date": "2025-10-16",
+    "city": "Hyderabad",
+    "queue": "vendor_onboarding",
+    "summary": "[P2] Hyderabad vendor_onboarding SLA breach hit 42.9% (+34.9 pp vs 14d baseline), P95=705m (1.61x baseline)",
+    "observed": {
+      "ticket_count": 21,
+      "sla_breach_pct": 42.86,
+      "p50_resolution_mins": 440.6,
+      "p90_resolution_mins": 598.6,
+      "p95_resolution_mins": 705.0,
+      "avg_backlog_age_hrs": 35.62
+    },
+    "baseline_14d": {
+      "sla_breach_pct": 7.92,
+      "p95_resolution_mins": 436.6,
+      "ticket_count": 14.6,
+      "avg_backlog_age_hrs": 9.39
+    },
+    "detector_scores": {
+      "composite_robust_z": 6.65,
+      "z_breach": 8.06,
+      "z_p95": 3.07,
+      "z_backlog": 9.42,
+      "isolation_forest_score": 0.0628
+    },
+    "recommended_runbook": "Activate temporary KYC verification pool and enable automated GSTIN pre-check queue prioritization."
+  }
+]
